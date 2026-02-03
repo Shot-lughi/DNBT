@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DNBT</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/menu.css') }}"> 
+        <script src="{{ url_for('static', filename='js/mainpage.js') }}"></script>  
+    </head>
+
+    <body>
+        
+        <div class="container">
+            <div class="left">
+                <a class="left-a" href="{{ url_for('menu') }}">
+                    <img src="{{ url_for('static', filename='image/Logo.png') }}" alt="logo">
+                </a>
+                <button onclick="gotopage1()" class="dropbtn">Notes</button>
+                <button onclick="gotopage2()" class="dropbtn">To Do List</button>
+                <button onclick="gotopage3()" class="dropbtn">Productivity Timer</button>
+                <button onclick="gotopage4()" class="dropbtn">Mood Advisor</button> 
+                <button onclick="gotopage5()" class="dropbtn">Daily Fortune</button>
+
+                <a href="https://i.pinimg.com/originals/ac/02/19/ac0219734cfc2fd5ea87b4a76dee3be1.gif">About us &#128511;</a>
+            </div>
+
+            <div class="right">
+                <div class="top">
+                    <h2>Definitely Not a Bomb Timer</h2>
+                </div>
+                <div class="center timer-background">
+                    <div class="center-timer" id="timerBox">
+                        <h1>Countdown Timer</h1>
+
+                        <div class="inputs">
+                            <input type="number" id="hours" placeholder="Hours" min="0" value="hours">
+                            <input type="number" id="minutes" placeholder="Minutes" min="0" max="59" value="minutes">
+                            <input type="number" id="seconds" placeholder="Seconds" min="0" max="59" value="seconds">
+                        </div>
+
+                        <button class="timer-button" type="button" id="startBtn">Start</button>
+                        <button class="timer-button" type="button" id="stopBtn">Stop</button>
+                        <button class="timer-button" type="button" id="resetBtn">Reset</button>
+
+                        <div style="color: white;" id="display">00:00:00</div>
+                    </div>
+
+                    <!-- FINISH OVERLAY -->
+                        <div id="finishOverlay" class="overlay hidden">
+                            <div class="overlay-box">
+                                <img id="finishImg" src="{{ url_for('static', filename='image/zazuna.jpg') }}" alt="finish">
+                                <button type="button" id="closeOverlayBtn">Close</button>
+                            </div>
+                        </div>
+                    </div>
+
+                
+            </div>
+
+        
+        </div>
+
+     
+        
+    </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DNBT</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/menu.css') }}"> 
+        <script src="{{ url_for('static', filename='js/mainpage.js') }}"></script>  
+    </head>
+
+    <body>
+        
+        <div class="container">
+            <div class="left">
+                <a class="left-a" href="{{ url_for('menu') }}">
+                    <img src="{{ url_for('static', filename='image/Logo.png') }}" alt="logo">
+                </a> 
+                <button onclick="gotopage1()" class="dropbtn">Notes</button>
+                <button onclick="gotopage2()" class="dropbtn">To Do List</button>
+                <button onclick="gotopage3()" class="dropbtn">Productivity Timer</button>
+                <button onclick="gotopage4()" class="dropbtn">Mood Advisor</button> 
+                <button onclick="gotopage5()" class="dropbtn">Daily Fortune</button>
+
+                <a href="https://i.pinimg.com/originals/ac/02/19/ac0219734cfc2fd5ea87b4a76dee3be1.gif">About us &#128511;</a>
+            </div>
+
+            <div class="right">
+                <div class="top">
+                    <h2>Definitely Not a Bomb Timer</h2>
+                </div>
+           
+                <div class="center mood-background">
+                    <div class="center-main">
+                        <div class="main-box">
+                            <a href="https://www.youtube.com/watch?v=omV5m5ZXkLg&t=78s">video of memes</a>
+                        </div>
+                         <div style="margin-right: 160px;" class="main-box">
+                            <a href="https://www.youtube.com/watch?v=39ColarOWKo">animal memes video</a>
+                        </div>
+                        <video class="meme-video" autoplay muted loop playsinline>
+                            <source src="{{ url_for('static', filename='image/shrek2.mp4') }}" type="video/mp4">
+                        </video>
+
+                    </div>
+                </div>
+
+           
+                    
+                
+            </div>
+
+          
+        </div>
+        
+    </body>
+</html>

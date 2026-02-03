@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DNBT Register</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/RegisterDNBT.css') }}">
+        <script defer src="{{ url_for('static', filename='js/mainpage.js') }}"></script>
+
+    </head>
+
+    <body>
+        <div class="main">
+            <h2>Register and have fun with DNBT</h2>
+           <form action="/register_user" method="POST">
+                {% with messages = get_flashed_messages() %}
+                {% if messages %}
+                {% for msg in messages %}
+                    <div class="error-msg">{{ msg }}</div>
+                {% endfor %}
+                {% endif %}
+                {% endwith %}
+                <input type="text" placeholder="Your Nickname" class="register" name="nickname">
+                <input type="text" name="email" placeholder="Email" class="register">
+                <input type="password" class="register" id="password" name="password" placeholder="Password" required>
+                <input type="password" name="confirm_password" placeholder="Confirm Password" class="register">
+
+                <button type="submit">Next</button>
+            </form>
+
+            <p>Have an account? <a href="{{ url_for('login') }}">Log In</a></p>
+        </div>
+    </body>
+</html>
